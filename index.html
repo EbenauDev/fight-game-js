@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="overlay hidden"></div>
+    <div class="dialog hidden">
+      <div class="dialog-content">
+        <p><span id="winner"></span></p>
+      </div>
+    </div>
+
+    <div class="game-board">
+      <div class="hud-top">
+        <div style="width: 100%; position: relative">
+          <div class="hud-life-bar-one"></div>
+        </div>
+        <div class="hud-timer"></div>
+        <div style="width: 100%; position: relative">
+          <div class="hud-life-bar-two"></div>
+        </div>
+      </div>
+      <canvas></canvas>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
